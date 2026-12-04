@@ -20,6 +20,7 @@ summary everywhere else.
 | [`afc-climate-risk`](plugins/afc-climate-risk) | Physical climate risk screening of assets to 2100, with damage and value at risk | Worldwide |
 | [`afc-planning-helper`](plugins/afc-planning-helper) | A first planning steer: constraints, documents the council is likely to ask for, consents | England |
 | [`afc-air-quality-neutral`](plugins/afc-air-quality-neutral) | Air Quality Neutral benchmarks and offsetting (London Plan SI 1) | Greater London |
+| [`afc-construction-dust`](plugins/afc-construction-dust) | Construction dust screening with the IAQM method (2024): receptors, background PM10, risk per activity, mitigation | UK |
 
 ## Install in Claude Code
 

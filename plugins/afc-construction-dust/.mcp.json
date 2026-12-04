@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "construction-dust": {
+      "type": "http",
+      "url": "https://afc-construction-dust.airandfloodconsultants.workers.dev/mcp"
+    }
+  }
+}

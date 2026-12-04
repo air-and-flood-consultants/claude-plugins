@@ -5,7 +5,7 @@
     "email": "info@airandfloodconsultants.co.uk",
     "url": "https://www.airandfloodconsultants.co.uk"
   },
-  "description": "Free planning and environmental screening tools for Claude by Air & Flood Consultants: flood zones, air quality, land contamination, basements, BNG and UGF, NPPF climate policies, physical climate risk, air quality neutral and a first planning steer.",
+  "description": "Free planning and environmental screening tools for Claude by Air & Flood Consultants: flood zones, air quality, land contamination, basements, BNG and UGF, NPPF climate policies, physical climate risk, air quality neutral, construction dust and a first planning steer.",
   "version": "1.0.0",
   "plugins": [
     {
@@ -146,6 +146,20 @@
         "AQN assessment",
         "London Plan SI 1",
         "Policy SI 1"
+      ]
+    },
+    {
+      "name": "afc-construction-dust",
+      "source": "./plugins/afc-construction-dust",
+      "description": "IAQM dust risk for your site. Check whether a UK building project needs a construction dust assessment, and its dust risk for demolition, earthworks, construction and trackout, with the IAQM method (January 2024): receptors from OpenStreetMap, background PM10, designated sites, the risk tables and the mitigation, with a map card, an editable form and a PDF.",
+      "category": "planning-and-environment",
+      "tags": [
+        "construction dust",
+        "dust risk assessment",
+        "construction dust risk assessment",
+        "CDRA",
+        "AQDRA",
+        "IAQM dust guidance"
       ]
     }
   ]

@@ -1,0 +1,33 @@
+{
+  "name": "afc-construction-dust",
+  "displayName": "Construction Dust Risk Checker",
+  "version": "1.0.0",
+  "description": "Check whether a UK building project needs a construction dust assessment, and its dust risk for demolition, earthworks, construction and trackout, with the IAQM method (January 2024): receptors from OpenStreetMap, background PM10, designated sites, the risk tables and the mitigation, with a map card, an editable form and a PDF. By Air & Flood Consultants.",
+  "author": {
+    "name": "Air & Flood Consultants",
+    "email": "info@airandfloodconsultants.co.uk",
+    "url": "https://www.airandfloodconsultants.co.uk"
+  },
+  "homepage": "https://afc-construction-dust.airandfloodconsultants.workers.dev/",
+  "repository": "https://github.com/air-and-flood-consultants/claude-plugins",
+  "license": "Apache-2.0",
+  "keywords": [
+    "construction dust",
+    "dust risk assessment",
+    "construction dust risk assessment",
+    "CDRA",
+    "AQDRA",
+    "IAQM dust guidance",
+    "dust management plan",
+    "demolition dust",
+    "earthworks",
+    "trackout",
+    "PM10",
+    "dust soiling"
+  ],
+  "icon": "./logo.png",
+  "documentationUrl": "https://afc-construction-dust.airandfloodconsultants.workers.dev/",
+  "supportUrl": "https://afc-construction-dust.airandfloodconsultants.workers.dev/support",
+  "privacyPolicyUrl": "https://afc-construction-dust.airandfloodconsultants.workers.dev/privacy",
+  "termsOfServiceUrl": "https://afc-construction-dust.airandfloodconsultants.workers.dev/terms"
+}
