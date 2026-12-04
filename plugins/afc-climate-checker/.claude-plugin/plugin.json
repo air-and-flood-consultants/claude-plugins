@@ -1,0 +1,33 @@
+{
+  "name": "afc-climate-checker",
+  "displayName": "Climate Policy Checker",
+  "version": "1.0.0",
+  "description": "Check a site in England against the NPPF 2026 climate change policies CC1, CC2 and CC3: what each asks, what the council will expect for your scheme, and the site's flood zone, surface water risk, climate change allowances and SuDS needs, on a map with a PDF. By Air & Flood Consultants.",
+  "author": {
+    "name": "Air & Flood Consultants",
+    "email": "info@airandfloodconsultants.co.uk",
+    "url": "https://www.airandfloodconsultants.co.uk"
+  },
+  "homepage": "https://afc-climate-checker.airandfloodconsultants.workers.dev/",
+  "repository": "https://github.com/air-and-flood-consultants/claude-plugins",
+  "license": "Apache-2.0",
+  "keywords": [
+    "NPPF climate change",
+    "NPPF 2026",
+    "CC1 CC2 CC3",
+    "planning for climate change",
+    "climate change adaptation planning",
+    "climate change mitigation planning",
+    "flood risk assessment",
+    "do I need a flood risk assessment",
+    "sequential test",
+    "exception test",
+    "climate change allowances",
+    "peak rainfall allowance"
+  ],
+  "icon": "./logo.png",
+  "documentationUrl": "https://afc-climate-checker.airandfloodconsultants.workers.dev/",
+  "supportUrl": "https://afc-climate-checker.airandfloodconsultants.workers.dev/support",
+  "privacyPolicyUrl": "https://afc-climate-checker.airandfloodconsultants.workers.dev/privacy",
+  "termsOfServiceUrl": "https://afc-climate-checker.airandfloodconsultants.workers.dev/terms"
+}

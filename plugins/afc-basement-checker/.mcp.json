@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "basement-checker": {
+      "type": "http",
+      "url": "https://afc-basement-checker.airandfloodconsultants.workers.dev/mcp"
+    }
+  }
+}

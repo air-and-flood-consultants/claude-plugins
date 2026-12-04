@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "bng-ugf-calculator": {
+      "type": "http",
+      "url": "https://afc-bng-ugf-calculator.airandfloodconsultants.workers.dev/mcp"
+    }
+  }
+}

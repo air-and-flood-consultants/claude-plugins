@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "climate-risk": {
+      "type": "http",
+      "url": "https://afc-climate-risk.airandfloodconsultants.workers.dev/mcp"
+    }
+  }
+}

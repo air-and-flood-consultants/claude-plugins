@@ -1,0 +1,33 @@
+{
+  "name": "afc-aqma-checker",
+  "displayName": "AQMA Checker UK",
+  "version": "1.1.0",
+  "description": "Check whether an address or postcode in the UK is in an Air Quality Management Area (AQMA), and whether a planning application there is likely to need an air quality assessment. See it on a map, move the pin to check another spot and download a PDF; in London, see the GLA's modelled NO2, PM10 and PM2.5 for 2025 and 2030. By Air & Flood Consultants.",
+  "author": {
+    "name": "Air & Flood Consultants",
+    "email": "info@airandfloodconsultants.co.uk",
+    "url": "https://www.airandfloodconsultants.co.uk"
+  },
+  "homepage": "https://afc-aqma-checker.airandfloodconsultants.workers.dev/",
+  "repository": "https://github.com/air-and-flood-consultants/claude-plugins",
+  "license": "Apache-2.0",
+  "keywords": [
+    "AQMA",
+    "AQMA checker",
+    "AQMA map",
+    "air quality management area",
+    "air quality management areas map",
+    "is my postcode in an AQMA",
+    "air quality assessment",
+    "air quality assessment for planning",
+    "do I need an air quality assessment",
+    "EPUK IAQM",
+    "Defra AQMA",
+    "UK"
+  ],
+  "icon": "./logo.png",
+  "documentationUrl": "https://afc-aqma-checker.airandfloodconsultants.workers.dev/",
+  "supportUrl": "https://afc-aqma-checker.airandfloodconsultants.workers.dev/support",
+  "privacyPolicyUrl": "https://afc-aqma-checker.airandfloodconsultants.workers.dev/privacy",
+  "termsOfServiceUrl": "https://afc-aqma-checker.airandfloodconsultants.workers.dev/terms"
+}

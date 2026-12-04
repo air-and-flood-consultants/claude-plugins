@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "contamination-checker": {
+      "type": "http",
+      "url": "https://afc-contamination-checker.airandfloodconsultants.workers.dev/mcp"
+    }
+  }
+}

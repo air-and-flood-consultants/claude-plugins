@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "flood-zone-checker": {
+      "type": "http",
+      "url": "https://afc-flood-zone-checker.airandfloodconsultants.workers.dev/mcp"
+    }
+  }
+}

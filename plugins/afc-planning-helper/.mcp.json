@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "planning-helper": {
+      "type": "http",
+      "url": "https://afc-planning-helper.airandfloodconsultants.workers.dev/mcp"
+    }
+  }
+}

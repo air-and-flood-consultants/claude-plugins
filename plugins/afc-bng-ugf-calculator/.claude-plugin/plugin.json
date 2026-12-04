@@ -1,0 +1,33 @@
+{
+  "name": "afc-bng-ugf-calculator",
+  "displayName": "BNG and UGF Calculator",
+  "version": "1.0.0",
+  "description": "Work out indicative biodiversity net gain (BNG) and the Urban Greening Factor (UGF) for a planning application in England: upload your site plan, set the scale, draw the habitats and see the units, the 10% target, trading rules, exemptions and UGF, with Excel and PDF downloads. By Air & Flood Consultants.",
+  "author": {
+    "name": "Air & Flood Consultants",
+    "email": "info@airandfloodconsultants.co.uk",
+    "url": "https://www.airandfloodconsultants.co.uk"
+  },
+  "homepage": "https://afc-bng-ugf-calculator.airandfloodconsultants.workers.dev/",
+  "repository": "https://github.com/air-and-flood-consultants/claude-plugins",
+  "license": "Apache-2.0",
+  "keywords": [
+    "biodiversity net gain",
+    "BNG calculator",
+    "biodiversity net gain calculator",
+    "BNG metric",
+    "statutory biodiversity metric",
+    "small sites metric",
+    "biodiversity units",
+    "10% biodiversity net gain",
+    "BNG exemption",
+    "habitat units",
+    "urban greening factor",
+    "UGF calculator"
+  ],
+  "icon": "./logo.png",
+  "documentationUrl": "https://afc-bng-ugf-calculator.airandfloodconsultants.workers.dev/",
+  "supportUrl": "https://afc-bng-ugf-calculator.airandfloodconsultants.workers.dev/support",
+  "privacyPolicyUrl": "https://afc-bng-ugf-calculator.airandfloodconsultants.workers.dev/privacy",
+  "termsOfServiceUrl": "https://afc-bng-ugf-calculator.airandfloodconsultants.workers.dev/terms"
+}

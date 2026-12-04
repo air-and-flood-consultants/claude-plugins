@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "climate-checker": {
+      "type": "http",
+      "url": "https://afc-climate-checker.airandfloodconsultants.workers.dev/mcp"
+    }
+  }
+}

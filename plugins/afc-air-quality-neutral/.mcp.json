@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "air-quality-neutral": {
+      "type": "http",
+      "url": "https://afc-air-quality-neutral.airandfloodconsultants.workers.dev/mcp"
+    }
+  }
+}

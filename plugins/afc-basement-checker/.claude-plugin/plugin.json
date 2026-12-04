@@ -1,0 +1,33 @@
+{
+  "name": "afc-basement-checker",
+  "displayName": "Basement Impact Checker",
+  "version": "1.0.0",
+  "description": "A first basement impact screening for an address in England, London first: whether the council is likely to ask for a Basement Impact Assessment, and what geology, groundwater, slopes, lost rivers, tunnels and flood risk look like there, on a map with a movable pin and a PDF. By Air & Flood Consultants.",
+  "author": {
+    "name": "Air & Flood Consultants",
+    "email": "info@airandfloodconsultants.co.uk",
+    "url": "https://www.airandfloodconsultants.co.uk"
+  },
+  "homepage": "https://afc-basement-checker.airandfloodconsultants.workers.dev/",
+  "repository": "https://github.com/air-and-flood-consultants/claude-plugins",
+  "license": "Apache-2.0",
+  "keywords": [
+    "basement impact assessment",
+    "BIA",
+    "basement planning permission",
+    "basement extension",
+    "basement London",
+    "Camden basement",
+    "basement screening",
+    "lightwell planning",
+    "cellar conversion planning",
+    "subterranean development",
+    "London Clay",
+    "groundwater basement"
+  ],
+  "icon": "./logo.png",
+  "documentationUrl": "https://afc-basement-checker.airandfloodconsultants.workers.dev/",
+  "supportUrl": "https://afc-basement-checker.airandfloodconsultants.workers.dev/support",
+  "privacyPolicyUrl": "https://afc-basement-checker.airandfloodconsultants.workers.dev/privacy",
+  "termsOfServiceUrl": "https://afc-basement-checker.airandfloodconsultants.workers.dev/terms"
+}

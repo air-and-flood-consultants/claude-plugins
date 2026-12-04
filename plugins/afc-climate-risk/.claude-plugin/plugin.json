@@ -1,0 +1,33 @@
+{
+  "name": "afc-climate-risk",
+  "displayName": "Climate Risk Screener",
+  "version": "2.0.0",
+  "description": "Screen a portfolio of assets anywhere in the world for physical climate risk: flooding, tropical cyclones, wildfire, extreme heat, temperature rise, rainfall change, drought and sea level rise, today and in 2030, 2050 and 2100 under SSP or RCP scenarios, with expected damage, downtime, working days lost to heat and value at risk. Upload a CSV or Excel file, see a map and table, and download Excel, CSV or PDF. By Air & Flood Consultants.",
+  "author": {
+    "name": "Air & Flood Consultants",
+    "email": "info@airandfloodconsultants.co.uk",
+    "url": "https://www.airandfloodconsultants.co.uk"
+  },
+  "homepage": "https://afc-climate-risk.airandfloodconsultants.workers.dev/",
+  "repository": "https://github.com/air-and-flood-consultants/claude-plugins",
+  "license": "Apache-2.0",
+  "keywords": [
+    "physical climate risk",
+    "climate risk assessment",
+    "physical risk assessment",
+    "TCFD",
+    "ISSB",
+    "IFRS S2",
+    "climate risk screening",
+    "portfolio climate risk",
+    "asset climate risk",
+    "acute and chronic physical risk",
+    "flood risk",
+    "coastal flooding"
+  ],
+  "icon": "./logo.png",
+  "documentationUrl": "https://afc-climate-risk.airandfloodconsultants.workers.dev/",
+  "supportUrl": "https://afc-climate-risk.airandfloodconsultants.workers.dev/support",
+  "privacyPolicyUrl": "https://afc-climate-risk.airandfloodconsultants.workers.dev/privacy",
+  "termsOfServiceUrl": "https://afc-climate-risk.airandfloodconsultants.workers.dev/terms"
+}

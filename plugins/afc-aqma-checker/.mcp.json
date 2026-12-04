@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "aqma-checker": {
+      "type": "http",
+      "url": "https://afc-aqma-checker.airandfloodconsultants.workers.dev/mcp"
+    }
+  }
+}

@@ -1,0 +1,152 @@
+{
+  "name": "air-and-flood-consultants",
+  "owner": {
+    "name": "Air & Flood Consultants",
+    "email": "info@airandfloodconsultants.co.uk",
+    "url": "https://www.airandfloodconsultants.co.uk"
+  },
+  "description": "Free planning and environmental screening tools for Claude by Air & Flood Consultants: flood zones, air quality, land contamination, basements, BNG and UGF, NPPF climate policies, physical climate risk, air quality neutral and a first planning steer.",
+  "version": "1.0.0",
+  "plugins": [
+    {
+      "name": "afc-flood-zone-checker",
+      "source": "./plugins/afc-flood-zone-checker",
+      "description": "Check flood risk by postcode. Check the flood zone and surface water flood risk for any address, postcode or whole site in England.",
+      "category": "planning-and-environment",
+      "tags": [
+        "flood zone",
+        "flood zone checker",
+        "what flood zone am I in",
+        "flood risk by postcode",
+        "check flood risk",
+        "is my house in a flood zone"
+      ]
+    },
+    {
+      "name": "afc-aqfa-checker",
+      "source": "./plugins/afc-aqfa-checker",
+      "description": "London Air Quality Focus Areas. Check whether a London address or postcode is in a GLA Air Quality Focus Area (AQFA), and what London Plan Policy SI 1 means for a planning application there.",
+      "category": "planning-and-environment",
+      "tags": [
+        "air quality focus area",
+        "air quality focus areas London",
+        "air quality focus areas London map",
+        "AQFA",
+        "AQFA checker",
+        "GLA air quality focus areas"
+      ]
+    },
+    {
+      "name": "afc-aqma-checker",
+      "source": "./plugins/afc-aqma-checker",
+      "description": "Air Quality Management Areas. Check whether an address or postcode in the UK is in an Air Quality Management Area (AQMA), and whether a planning application there is likely to need an air quality assessment.",
+      "category": "planning-and-environment",
+      "tags": [
+        "AQMA",
+        "AQMA checker",
+        "AQMA map",
+        "air quality management area",
+        "air quality management areas map",
+        "is my postcode in an AQMA"
+      ]
+    },
+    {
+      "name": "afc-contamination-checker",
+      "source": "./plugins/afc-contamination-checker",
+      "description": "Land contamination screening. A first land contamination screening for an address or postcode in England: historic landfill and waste sites, made ground, aquifers, Source Protection Zones, coal mining, radon and current land uses nearby, and whether a planning application is likely to need a Phase 1 desk study.",
+      "category": "planning-and-environment",
+      "tags": [
+        "land contamination",
+        "contaminated land",
+        "contaminated land check",
+        "Phase 1 desk study",
+        "Phase 1 contamination report",
+        "preliminary risk assessment"
+      ]
+    },
+    {
+      "name": "afc-basement-checker",
+      "source": "./plugins/afc-basement-checker",
+      "description": "Basement impact screening. A first basement impact screening for an address in England, London first: whether the council is likely to ask for a Basement Impact Assessment, and what geology, groundwater, slopes, lost rivers, tunnels and flood risk look like there, on a map with a movable pin and a PDF.",
+      "category": "planning-and-environment",
+      "tags": [
+        "basement impact assessment",
+        "BIA",
+        "basement planning permission",
+        "basement extension",
+        "basement London",
+        "Camden basement"
+      ]
+    },
+    {
+      "name": "afc-bng-ugf-calculator",
+      "source": "./plugins/afc-bng-ugf-calculator",
+      "description": "Biodiversity net gain and UGF. Work out indicative biodiversity net gain (BNG) and the Urban Greening Factor (UGF) for a planning application in England: upload your site plan, set the scale, draw the habitats and see the units, the 10% target, trading rules, exemptions and UGF, with Excel and PDF downloads.",
+      "category": "planning-and-environment",
+      "tags": [
+        "biodiversity net gain",
+        "BNG calculator",
+        "biodiversity net gain calculator",
+        "BNG metric",
+        "statutory biodiversity metric",
+        "small sites metric"
+      ]
+    },
+    {
+      "name": "afc-climate-checker",
+      "source": "./plugins/afc-climate-checker",
+      "description": "NPPF CC1 to CC3 site checklist. Check a site in England against the NPPF 2026 climate change policies CC1, CC2 and CC3: what each asks, what the council will expect for your scheme, and the site's flood zone, surface water risk, climate change allowances and SuDS needs, on a map with a PDF.",
+      "category": "planning-and-environment",
+      "tags": [
+        "NPPF climate change",
+        "NPPF 2026",
+        "CC1 CC2 CC3",
+        "planning for climate change",
+        "climate change adaptation planning",
+        "climate change mitigation planning"
+      ]
+    },
+    {
+      "name": "afc-climate-risk",
+      "source": "./plugins/afc-climate-risk",
+      "description": "Physical climate risk scores. Screen a portfolio of assets anywhere in the world for physical climate risk: flooding, tropical cyclones, wildfire, extreme heat, temperature rise, rainfall change, drought and sea level rise, today and in 2030, 2050 and 2100 under SSP or RCP scenarios, with expected damage, downtime, working days lost to heat and value at risk.",
+      "category": "planning-and-environment",
+      "tags": [
+        "physical climate risk",
+        "climate risk assessment",
+        "physical risk assessment",
+        "TCFD",
+        "ISSB",
+        "IFRS S2"
+      ]
+    },
+    {
+      "name": "afc-planning-helper",
+      "source": "./plugins/afc-planning-helper",
+      "description": "First steer for planning. A first planning steer for a site in England, like a planning consultant would give: the constraints at the address on a map (listed buildings, conservation areas, Article 4, protected trees, Green Belt, flood zones, air quality, London Plan designations), the documents and reports the council is likely to ask for by development type, consents, typical officer questions and a short PDF.",
+      "category": "planning-and-environment",
+      "tags": [
+        "planning application",
+        "planning permission",
+        "validation checklist",
+        "local validation list",
+        "what do I need for planning",
+        "planning constraints"
+      ]
+    },
+    {
+      "name": "afc-air-quality-neutral",
+      "source": "./plugins/afc-air-quality-neutral",
+      "description": "AQN benchmarks and offsetting. Check whether a London development is Air Quality Neutral under London Plan Policy SI 1: the Building and Transport Emissions Benchmarks from the GLA guidance (February 2023), the simplified tests for minor schemes, and any offsetting payment, with an editable calculator card and a PDF.",
+      "category": "planning-and-environment",
+      "tags": [
+        "air quality neutral",
+        "AQN",
+        "air quality neutral calculator",
+        "AQN assessment",
+        "London Plan SI 1",
+        "Policy SI 1"
+      ]
+    }
+  ]
+}

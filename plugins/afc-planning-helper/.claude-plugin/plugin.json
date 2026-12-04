@@ -1,0 +1,33 @@
+{
+  "name": "afc-planning-helper",
+  "displayName": "Planning Helper England",
+  "version": "1.0.0",
+  "description": "A first planning steer for a site in England, like a planning consultant would give: the constraints at the address on a map (listed buildings, conservation areas, Article 4, protected trees, Green Belt, flood zones, air quality, London Plan designations), the documents and reports the council is likely to ask for by development type, consents, typical officer questions and a short PDF. By Air & Flood Consultants.",
+  "author": {
+    "name": "Air & Flood Consultants",
+    "email": "info@airandfloodconsultants.co.uk",
+    "url": "https://www.airandfloodconsultants.co.uk"
+  },
+  "homepage": "https://afc-planning-helper.airandfloodconsultants.workers.dev/",
+  "repository": "https://github.com/air-and-flood-consultants/claude-plugins",
+  "license": "Apache-2.0",
+  "keywords": [
+    "planning application",
+    "planning permission",
+    "validation checklist",
+    "local validation list",
+    "what do I need for planning",
+    "planning constraints",
+    "conservation area",
+    "is my house listed",
+    "listed building",
+    "Article 4 direction",
+    "tree preservation order",
+    "green belt"
+  ],
+  "icon": "./logo.png",
+  "documentationUrl": "https://afc-planning-helper.airandfloodconsultants.workers.dev/",
+  "supportUrl": "https://afc-planning-helper.airandfloodconsultants.workers.dev/support",
+  "privacyPolicyUrl": "https://afc-planning-helper.airandfloodconsultants.workers.dev/privacy",
+  "termsOfServiceUrl": "https://afc-planning-helper.airandfloodconsultants.workers.dev/terms"
+}
