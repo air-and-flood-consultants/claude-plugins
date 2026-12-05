@@ -33,6 +33,8 @@ Limitations:
 
 Published by Air & Flood Consultants, a UK consultancy that prepares flood risk assessments, drainage strategies, air quality assessments, ventilation strategies, basement impact assessments and contamination desk studies for planning applications. Where the checklist includes one of these, the result links to our website.
 
+Publisher's own promotion: where a related report may be needed, the result links to a quote request from Air & Flood Consultants, the publisher. These aren't affiliate links, and any qualified consultant can do the work.
+
 ## What this plugin adds
 
 **MCP server (remote, no sign-in):** `https://afc-planning-helper.airandfloodconsultants.workers.dev/mcp`, hosted by Air & Flood Consultants on Cloudflare Workers. In the

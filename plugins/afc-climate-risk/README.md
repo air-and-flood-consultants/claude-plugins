@@ -36,6 +36,8 @@ Limitations:
 
 Published by Air & Flood Consultants, a UK consultancy that prepares flood risk assessments, drainage strategies and climate-related assessments. Each result links to a way to ask us about a site-specific assessment.
 
+Publisher's own promotion: where a related report may be needed, the result links to a quote request from Air & Flood Consultants, the publisher. These aren't affiliate links, and any qualified consultant can do the work.
+
 ## What this plugin adds
 
 **MCP server (remote, no sign-in):** `https://afc-climate-risk.airandfloodconsultants.workers.dev/mcp`, hosted by Air & Flood Consultants on Cloudflare Workers. In the

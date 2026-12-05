@@ -37,6 +37,8 @@ Limitations:
 
 Published by Air & Flood Consultants, a UK consultancy that prepares flood risk assessments, SuDS strategies and air quality assessments for planning applications.
 
+Publisher's own promotion: where a related report may be needed, the result links to a quote request from Air & Flood Consultants, the publisher. These aren't affiliate links, and any qualified consultant can do the work.
+
 ## What this plugin adds
 
 **MCP server (remote, no sign-in):** `https://afc-bng-ugf-calculator.airandfloodconsultants.workers.dev/mcp`, hosted by Air & Flood Consultants on Cloudflare Workers. In the

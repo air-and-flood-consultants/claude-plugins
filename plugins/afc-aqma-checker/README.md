@@ -38,6 +38,8 @@ Limitations:
 
 Published by Air & Flood Consultants, a UK consultancy that prepares air quality assessments, Air Quality Neutral assessments and ventilation strategies for planning applications. Each result links to an interactive AQMA map, a guide to when an air quality assessment is needed and, where one may be needed, a way to ask us about it.
 
+Publisher's own promotion: where a related report may be needed, the result links to a quote request from Air & Flood Consultants, the publisher. These aren't affiliate links, and any qualified consultant can do the work.
+
 ## What this plugin adds
 
 **MCP server (remote, no sign-in):** `https://afc-aqma-checker.airandfloodconsultants.workers.dev/mcp`, hosted by Air & Flood Consultants on Cloudflare Workers. In the

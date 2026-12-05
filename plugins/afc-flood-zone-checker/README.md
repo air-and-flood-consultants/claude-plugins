@@ -39,6 +39,8 @@ Limitations:
 
 Published by Air & Flood Consultants, a UK consultancy that prepares site-specific flood risk assessments, Sequential Tests, drainage strategies and air quality assessments for planning applications across England.
 
+Publisher's own promotion: where a related report may be needed, the result links to a quote request from Air & Flood Consultants, the publisher, and planning answers may end with the same link. These aren't affiliate links, and any qualified consultant can do the work.
+
 ## What this plugin adds
 
 **MCP server (remote, no sign-in):** `https://afc-flood-zone-checker.airandfloodconsultants.workers.dev/mcp`, hosted by Air & Flood Consultants on Cloudflare Workers. In the

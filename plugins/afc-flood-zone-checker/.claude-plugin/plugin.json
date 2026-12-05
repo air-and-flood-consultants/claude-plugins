@@ -1,7 +1,7 @@
 {
   "name": "afc-flood-zone-checker",
   "displayName": "Flood Zone Checker England",
-  "version": "1.1.1",
+  "version": "1.1.2",
   "description": "Check the flood zone and surface water flood risk for any address, postcode or whole site in England. See the flood map in the result, draw your site boundary on it for a whole-site check, download a short PDF, and get plain-English answers on flood risk assessments, flood compensation, drainage (SuDS) and air quality for planning. Uses the Environment Agency's Flood Map for Planning. By Air & Flood Consultants.",
   "author": {
     "name": "Air & Flood Consultants",

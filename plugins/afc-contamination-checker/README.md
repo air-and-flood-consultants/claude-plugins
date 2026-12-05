@@ -36,6 +36,8 @@ Limitations:
 
 Published by Air & Flood Consultants, a UK consultancy that prepares Phase 1 contamination desk studies, flood risk assessments and air quality assessments for planning applications. Each result links to guidance on Phase 1 assessments and, where one may be needed, a way to ask us about one.
 
+Publisher's own promotion: where a related report may be needed, the result links to a quote request from Air & Flood Consultants, the publisher. These aren't affiliate links, and any qualified consultant can do the work.
+
 ## What this plugin adds
 
 **MCP server (remote, no sign-in):** `https://afc-contamination-checker.airandfloodconsultants.workers.dev/mcp`, hosted by Air & Flood Consultants on Cloudflare Workers. In the
