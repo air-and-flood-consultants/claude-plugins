@@ -1,6 +1,6 @@
 # Climate Policy Checker
 
-![Climate Policy Checker logo](logo.png)
+![Climate Policy Checker logo](.claude-plugin/icon.png)
 
 NPPF CC1 to CC3 site checklist. A free screening tool for Claude by [Air & Flood Consultants](https://www.airandfloodconsultants.co.uk), a UK consultancy.
 

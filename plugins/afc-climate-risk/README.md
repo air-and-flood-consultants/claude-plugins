@@ -1,6 +1,6 @@
 # Climate Risk Screener
 
-![Climate Risk Screener logo](logo.png)
+![Climate Risk Screener logo](.claude-plugin/icon.png)
 
 Physical climate risk scores. A free screening tool for Claude by [Air & Flood Consultants](https://www.airandfloodconsultants.co.uk), a UK consultancy.
 

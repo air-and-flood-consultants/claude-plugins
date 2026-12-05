@@ -25,7 +25,7 @@
     "London Clay",
     "groundwater basement"
   ],
-  "icon": "./logo.png",
+  "icon": "./.claude-plugin/icon.png",
   "documentationUrl": "https://afc-basement-checker.airandfloodconsultants.workers.dev/",
   "supportUrl": "https://afc-basement-checker.airandfloodconsultants.workers.dev/support",
   "privacyPolicyUrl": "https://afc-basement-checker.airandfloodconsultants.workers.dev/privacy",

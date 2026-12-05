@@ -25,7 +25,7 @@
     "AQN offsetting",
     "air quality offsetting payment"
   ],
-  "icon": "./logo.png",
+  "icon": "./.claude-plugin/icon.png",
   "documentationUrl": "https://afc-air-quality-neutral.airandfloodconsultants.workers.dev/",
   "supportUrl": "https://afc-air-quality-neutral.airandfloodconsultants.workers.dev/support",
   "privacyPolicyUrl": "https://afc-air-quality-neutral.airandfloodconsultants.workers.dev/privacy",

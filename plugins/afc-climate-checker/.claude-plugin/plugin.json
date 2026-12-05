@@ -25,7 +25,7 @@
     "climate change allowances",
     "peak rainfall allowance"
   ],
-  "icon": "./logo.png",
+  "icon": "./.claude-plugin/icon.png",
   "documentationUrl": "https://afc-climate-checker.airandfloodconsultants.workers.dev/",
   "supportUrl": "https://afc-climate-checker.airandfloodconsultants.workers.dev/support",
   "privacyPolicyUrl": "https://afc-climate-checker.airandfloodconsultants.workers.dev/privacy",

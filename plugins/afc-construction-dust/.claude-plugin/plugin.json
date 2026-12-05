@@ -25,7 +25,7 @@
     "PM10",
     "dust soiling"
   ],
-  "icon": "./logo.png",
+  "icon": "./.claude-plugin/icon.png",
   "documentationUrl": "https://afc-construction-dust.airandfloodconsultants.workers.dev/",
   "supportUrl": "https://afc-construction-dust.airandfloodconsultants.workers.dev/support",
   "privacyPolicyUrl": "https://afc-construction-dust.airandfloodconsultants.workers.dev/privacy",

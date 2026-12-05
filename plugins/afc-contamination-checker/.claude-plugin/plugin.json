@@ -25,7 +25,7 @@
     "landfill near me",
     "made ground"
   ],
-  "icon": "./logo.png",
+  "icon": "./.claude-plugin/icon.png",
   "documentationUrl": "https://afc-contamination-checker.airandfloodconsultants.workers.dev/",
   "supportUrl": "https://afc-contamination-checker.airandfloodconsultants.workers.dev/support",
   "privacyPolicyUrl": "https://afc-contamination-checker.airandfloodconsultants.workers.dev/privacy",

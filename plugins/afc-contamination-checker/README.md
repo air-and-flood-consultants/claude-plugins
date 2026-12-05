@@ -1,6 +1,6 @@
 # Land Contamination Checker
 
-![Land Contamination Checker logo](logo.png)
+![Land Contamination Checker logo](.claude-plugin/icon.png)
 
 Land contamination screening. A free screening tool for Claude by [Air & Flood Consultants](https://www.airandfloodconsultants.co.uk), a UK consultancy.
 

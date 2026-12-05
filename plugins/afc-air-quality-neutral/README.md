@@ -1,6 +1,6 @@
 # Air Quality Neutral Calculator
 
-![Air Quality Neutral Calculator logo](logo.png)
+![Air Quality Neutral Calculator logo](.claude-plugin/icon.png)
 
 AQN benchmarks and offsetting. A free screening tool for Claude by [Air & Flood Consultants](https://www.airandfloodconsultants.co.uk), a UK consultancy.
 

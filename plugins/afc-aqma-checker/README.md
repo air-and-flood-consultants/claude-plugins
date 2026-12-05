@@ -1,6 +1,6 @@
 # AQMA Checker UK
 
-![AQMA Checker UK logo](logo.png)
+![AQMA Checker UK logo](.claude-plugin/icon.png)
 
 Air Quality Management Areas. A free screening tool for Claude by [Air & Flood Consultants](https://www.airandfloodconsultants.co.uk), a UK consultancy.
 

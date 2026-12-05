@@ -25,7 +25,7 @@
     "tree preservation order",
     "green belt"
   ],
-  "icon": "./logo.png",
+  "icon": "./.claude-plugin/icon.png",
   "documentationUrl": "https://afc-planning-helper.airandfloodconsultants.workers.dev/",
   "supportUrl": "https://afc-planning-helper.airandfloodconsultants.workers.dev/support",
   "privacyPolicyUrl": "https://afc-planning-helper.airandfloodconsultants.workers.dev/privacy",

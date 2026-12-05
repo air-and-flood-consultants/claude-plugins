@@ -25,7 +25,7 @@
     "Defra AQMA",
     "UK"
   ],
-  "icon": "./logo.png",
+  "icon": "./.claude-plugin/icon.png",
   "documentationUrl": "https://afc-aqma-checker.airandfloodconsultants.workers.dev/",
   "supportUrl": "https://afc-aqma-checker.airandfloodconsultants.workers.dev/support",
   "privacyPolicyUrl": "https://afc-aqma-checker.airandfloodconsultants.workers.dev/privacy",

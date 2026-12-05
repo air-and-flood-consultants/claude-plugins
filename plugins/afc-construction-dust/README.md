@@ -1,6 +1,6 @@
 # Construction Dust Risk Checker
 
-![Construction Dust Risk Checker logo](logo.png)
+![Construction Dust Risk Checker logo](.claude-plugin/icon.png)
 
 IAQM dust risk for your site. A free screening tool for Claude by [Air & Flood Consultants](https://www.airandfloodconsultants.co.uk), a UK consultancy.
 

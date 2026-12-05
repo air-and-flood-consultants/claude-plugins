@@ -1,6 +1,6 @@
 # Planning Helper England
 
-![Planning Helper England logo](logo.png)
+![Planning Helper England logo](.claude-plugin/icon.png)
 
 First steer for planning. A free screening tool for Claude by [Air & Flood Consultants](https://www.airandfloodconsultants.co.uk), a UK consultancy.
 

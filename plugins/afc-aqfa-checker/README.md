@@ -1,6 +1,6 @@
 # London AQFA Checker
 
-![London AQFA Checker logo](logo.png)
+![London AQFA Checker logo](.claude-plugin/icon.png)
 
 London Air Quality Focus Areas. A free screening tool for Claude by [Air & Flood Consultants](https://www.airandfloodconsultants.co.uk), a UK consultancy.
 

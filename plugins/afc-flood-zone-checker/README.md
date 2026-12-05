@@ -1,6 +1,6 @@
 # Flood Zone Checker England
 
-![Flood Zone Checker England logo](logo.png)
+![Flood Zone Checker England logo](.claude-plugin/icon.png)
 
 Check flood risk by postcode. A free screening tool for Claude by [Air & Flood Consultants](https://www.airandfloodconsultants.co.uk), a UK consultancy.
 

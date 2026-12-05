@@ -25,7 +25,7 @@
     "urban greening factor",
     "UGF calculator"
   ],
-  "icon": "./logo.png",
+  "icon": "./.claude-plugin/icon.png",
   "documentationUrl": "https://afc-bng-ugf-calculator.airandfloodconsultants.workers.dev/",
   "supportUrl": "https://afc-bng-ugf-calculator.airandfloodconsultants.workers.dev/support",
   "privacyPolicyUrl": "https://afc-bng-ugf-calculator.airandfloodconsultants.workers.dev/privacy",
