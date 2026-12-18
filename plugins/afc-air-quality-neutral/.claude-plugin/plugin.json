@@ -1,7 +1,7 @@
 {
   "name": "afc-air-quality-neutral",
   "displayName": "Air Quality Neutral Calculator",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Check whether a London development is Air Quality Neutral under London Plan Policy SI 1: the Building and Transport Emissions Benchmarks from the GLA guidance (February 2023), the simplified tests for minor schemes, and any offsetting payment, with an editable calculator card and a PDF. By Air & Flood Consultants.",
   "author": {
     "name": "Air & Flood Consultants",

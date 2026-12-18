@@ -1,7 +1,5 @@
 # Flood Zone Checker England
 
-![Flood Zone Checker England logo](.claude-plugin/icon.png)
-
 Check flood risk by postcode. A free screening tool for Claude by [Air & Flood Consultants](https://www.airandfloodconsultants.co.uk), a UK consultancy.
 
 Find out which flood zone an address or a whole development site in England is in. Give Claude a postcode or street address, see the result and the flood map straight away, with the address pinned, and draw your site boundary on the map for a check of every part of the site, not just one point.

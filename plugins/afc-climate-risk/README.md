@@ -1,7 +1,5 @@
 # Climate Risk Screener
 
-![Climate Risk Screener logo](.claude-plugin/icon.png)
-
 Physical climate risk scores. A free screening tool for Claude by [Air & Flood Consultants](https://www.airandfloodconsultants.co.uk), a UK consultancy.
 
 Screen a list of assets anywhere in the world for physical climate risk: the hazard screening behind TCFD and ISSB (IFRS S2) climate disclosures, property due diligence and portfolio reviews.

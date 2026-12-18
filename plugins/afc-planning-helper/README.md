@@ -1,7 +1,5 @@
 # Planning Helper England
 
-![Planning Helper England logo](.claude-plugin/icon.png)
-
 First steer for planning. A free screening tool for Claude by [Air & Flood Consultants](https://www.airandfloodconsultants.co.uk), a UK consultancy.
 
 Get a first steer on a planning application for any address in England, the way a planning consultant would give one at a first meeting. London is covered in most detail.

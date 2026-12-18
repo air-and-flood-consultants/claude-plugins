@@ -1,7 +1,5 @@
 # Basement Impact Checker
 
-![Basement Impact Checker logo](.claude-plugin/icon.png)
-
 Basement impact screening. A free screening tool for Claude by [Air & Flood Consultants](https://www.airandfloodconsultants.co.uk), a UK consultancy.
 
 Planning a basement, a cellar conversion, a lightwell or a lowered floor? Get a first screening of the site in seconds, before you commission any reports.

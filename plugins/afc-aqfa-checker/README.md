@@ -1,7 +1,5 @@
 # London AQFA Checker
 
-![London AQFA Checker logo](.claude-plugin/icon.png)
-
 London Air Quality Focus Areas. A free screening tool for Claude by [Air & Flood Consultants](https://www.airandfloodconsultants.co.uk), a UK consultancy.
 
 Check whether a London address or postcode is in one of the GLA's 160 Air Quality Focus Areas (AQFA), and what London Plan 2021 Policy SI 1 means for a planning application there.

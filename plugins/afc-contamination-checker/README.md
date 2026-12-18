@@ -1,7 +1,5 @@
 # Land Contamination Checker
 
-![Land Contamination Checker logo](.claude-plugin/icon.png)
-
 Land contamination screening. A free screening tool for Claude by [Air & Flood Consultants](https://www.airandfloodconsultants.co.uk), a UK consultancy.
 
 Get a first, indicative land contamination screening for an address or postcode in England, and find out whether a planning application there is likely to need a Phase 1 contamination desk study (preliminary risk assessment).

@@ -1,7 +1,5 @@
 # BNG and UGF Calculator
 
-![BNG and UGF Calculator logo](.claude-plugin/icon.png)
-
 Biodiversity net gain and UGF. A free screening tool for Claude by [Air & Flood Consultants](https://www.airandfloodconsultants.co.uk), a UK consultancy.
 
 Work out biodiversity net gain (BNG) and the Urban Greening Factor (UGF) for a planning application in England, straight from your site plan.

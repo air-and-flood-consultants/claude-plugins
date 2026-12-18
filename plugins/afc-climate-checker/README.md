@@ -1,7 +1,5 @@
 # Climate Policy Checker
 
-![Climate Policy Checker logo](.claude-plugin/icon.png)
-
 NPPF CC1 to CC3 site checklist. A free screening tool for Claude by [Air & Flood Consultants](https://www.airandfloodconsultants.co.uk), a UK consultancy.
 
 Check a site in England against the climate change policies of the National Planning Policy Framework (August 2026): CC1 planning for climate change, CC2 mitigation and CC3 adaptation.

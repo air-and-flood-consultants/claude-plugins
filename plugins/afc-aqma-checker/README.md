@@ -1,7 +1,5 @@
 # AQMA Checker UK
 
-![AQMA Checker UK logo](.claude-plugin/icon.png)
-
 Air Quality Management Areas. A free screening tool for Claude by [Air & Flood Consultants](https://www.airandfloodconsultants.co.uk), a UK consultancy.
 
 Check whether an address or postcode anywhere in the UK is in an Air Quality Management Area (AQMA), and whether a planning application there is likely to need an air quality assessment.

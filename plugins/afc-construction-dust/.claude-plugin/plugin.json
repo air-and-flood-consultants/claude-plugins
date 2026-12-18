@@ -1,7 +1,7 @@
 {
   "name": "afc-construction-dust",
   "displayName": "Construction Dust Risk Checker",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Check whether a UK building project needs a construction dust assessment, and its dust risk for demolition, earthworks, construction and trackout, with the IAQM method (January 2024): receptors from OpenStreetMap, background PM10, designated sites, the risk tables and the mitigation, with a map card, an editable form and a PDF. By Air & Flood Consultants.",
   "author": {
     "name": "Air & Flood Consultants",

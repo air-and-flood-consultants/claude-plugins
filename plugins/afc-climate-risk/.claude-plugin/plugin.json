@@ -1,7 +1,7 @@
 {
   "name": "afc-climate-risk",
   "displayName": "Climate Risk Screener",
-  "version": "2.0.0",
+  "version": "2.0.1",
   "description": "Screen a portfolio of assets anywhere in the world for physical climate risk: flooding, tropical cyclones, wildfire, extreme heat, temperature rise, rainfall change, drought and sea level rise, today and in 2030, 2050 and 2100 under SSP or RCP scenarios, with expected damage, downtime, working days lost to heat and value at risk. Upload a CSV or Excel file, see a map and table, and download Excel, CSV or PDF. By Air & Flood Consultants.",
   "author": {
     "name": "Air & Flood Consultants",

@@ -1,7 +1,7 @@
 {
   "name": "afc-contamination-checker",
   "displayName": "Land Contamination Checker",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "A first land contamination screening for an address or postcode in England: historic landfill and waste sites, made ground, aquifers, Source Protection Zones, coal mining, radon and current land uses nearby, and whether a planning application is likely to need a Phase 1 desk study. See it on a map, move the pin to check another spot, and download a PDF. By Air & Flood Consultants.",
   "author": {
     "name": "Air & Flood Consultants",

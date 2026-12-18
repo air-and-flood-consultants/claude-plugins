@@ -1,7 +1,7 @@
 {
   "name": "afc-aqma-checker",
   "displayName": "AQMA Checker UK",
-  "version": "1.1.0",
+  "version": "1.1.1",
   "description": "Check whether an address or postcode in the UK is in an Air Quality Management Area (AQMA), and whether a planning application there is likely to need an air quality assessment. See it on a map, move the pin to check another spot and download a PDF; in London, see the GLA's modelled NO2, PM10 and PM2.5 for 2025 and 2030. By Air & Flood Consultants.",
   "author": {
     "name": "Air & Flood Consultants",

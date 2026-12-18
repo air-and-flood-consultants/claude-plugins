@@ -1,7 +1,7 @@
 {
   "name": "afc-aqfa-checker",
   "displayName": "London AQFA Checker",
-  "version": "1.1.0",
+  "version": "1.1.1",
   "description": "Check whether a London address or postcode is in a GLA Air Quality Focus Area (AQFA), and what London Plan Policy SI 1 means for a planning application there. See it on a map with the GLA's modelled NO2, PM10 and PM2.5 for 2025 and 2030, move the pin to check another spot, and download a PDF. By Air & Flood Consultants.",
   "author": {
     "name": "Air & Flood Consultants",

@@ -1,7 +1,5 @@
 # Air Quality Neutral Calculator
 
-![Air Quality Neutral Calculator logo](.claude-plugin/icon.png)
-
 AQN benchmarks and offsetting. A free screening tool for Claude by [Air & Flood Consultants](https://www.airandfloodconsultants.co.uk), a UK consultancy.
 
 Check whether a development in London is Air Quality Neutral under London Plan Policy SI 1, using the Greater London Authority's Air Quality Neutral London Plan Guidance (February 2023).

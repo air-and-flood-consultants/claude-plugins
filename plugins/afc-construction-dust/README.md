@@ -1,7 +1,5 @@
 # Construction Dust Risk Checker
 
-![Construction Dust Risk Checker logo](.claude-plugin/icon.png)
-
 IAQM dust risk for your site. A free screening tool for Claude by [Air & Flood Consultants](https://www.airandfloodconsultants.co.uk), a UK consultancy.
 
 Check whether your building project needs a construction dust assessment, and how risky it is, using the Institute of Air Quality Management's Guidance on the assessment of dust from demolition and construction (January 2024). In London it also applies the Mayor of London's Control of Dust and Emissions guidance.
